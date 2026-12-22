@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Joumas data portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#211e1b);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5f5a53,#aaa39a);--rule:light-dark(#cfcac2,#38332e);--brick:light-dark(#c8371e,#f0684e);--tint:light-dark(#f4dfd9,#3a201a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+[data-l=en] .fr,[data-l=fr] .en{display:none}
+.lang{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{font:700 13px "Schibsted Grotesk",sans-serif;border:0;background:none;color:var(--ink);padding:0 12px;min-height:34px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-block:12px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.top b{font-size:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:500}
+.top nav a{text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.top nav a:hover{color:var(--brick)}
+</style>
+<header class="top band">
+ <div class="wrap">
+  <b>José Joumas</b>
+  <nav><a href="#projects"><span class="en">Projects</span><span class="fr">Projets</span></a><a href="#about"><span class="en">About</span><span class="fr">À propos</span></a><a href="#tools"><span class="en">Tools</span><span class="fr">Outils</span></a><a href="#contact">Contact</a><span class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-fr" aria-pressed="false">FR</button></span></nav>
+ </div>
+</header>
+
+<main id="home">
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.avatar{width:80px;height:80px;border-radius:50%;object-fit:cover;flex:none;display:block}
+.role{font-weight:700}.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.avail i{width:9px;height:9px;border-radius:50%;background:var(--brick)}
+.hero h1{font-size:clamp(36px,5.4vw,58px)}
+.hero h1 em{font-style:normal;color:var(--brick)}
+.pitch{font-size:18px;max-width:56ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.board{background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,28px);display:grid;gap:18px}
+.board div{border-top:2px solid var(--ink);padding-top:10px}
+.board strong{display:block;font-size:clamp(40px,6vw,60px);line-height:1;font-weight:800}
+.board div:first-child strong{color:var(--brick)}
+.board div>span{font-size:15px;color:var(--mute)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero band">
+ <div class="wrap">
+  <div>
+   <div class="who">
+    <img class="avatar" src="img/photo.jpg" alt="José Joumas">
+    <div><div class="role">Data Analyst · Business Analyst · Data Scientist</div><div class="avail"><i></i><span class="en">Open to a 6-month end-of-studies internship from May 2027</span><span class="fr">Disponible pour un stage de fin d'études de 6 mois à partir de mai 2027</span></div></div>
+   </div>
+   <h1><span class="en">I turn business data into <em>decisions</em> a team can act on.</span><span class="fr">Je transforme les données d'une entreprise en <em>décisions</em> concrètes.</span></h1>
+   <p class="pitch"><span class="en">Each project here starts from a business question, finds the answer in the data and ends with what the company should do next.</span><span class="fr">Chaque projet part d'une question business, trouve la réponse dans les données et se termine par ce que l'entreprise devrait faire ensuite.</span></p>
+   <div class="cta"><a class="btn main" href="#projects"><span class="en">See the projects</span><span class="fr">Voir les projets</span></a><a class="btn" href="https://linkedin.com/in/jos%C3%A9-joumas-b0638019b">LinkedIn</a><a class="btn" href="https://github.com/joumadjose-lang">GitHub</a></div>
+  </div>
+  <div class="board" aria-label="Key results / Résultats clés">
+   <div><strong><span class="en">88%</span><span class="fr">88 %</span></strong><span><span class="en">of leaving telecom customers flagged before they left</span><span class="fr">des clients télécom partants repérés avant leur départ</span></span></div>
+   <div><strong>4</strong><span><span class="en">retail customer segments, each with its own marketing plan</span><span class="fr">segments de clients en distribution, chacun avec son plan marketing</span></span></div>
+   <div><strong id="count-p">3</strong><span><span class="en">end-to-end projects, from raw data to recommendation</span><span class="fr">projets complets, des données brutes à la recommandation</span></span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.sec h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 26px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:var(--panel);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;padding:8px;display:block;border-bottom:1px solid var(--rule)}
+.card .in{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font-size:13px;font-weight:700;color:var(--brick)}
+.card h3{font-size:22px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card .res{color:var(--ink);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chips span{font-size:13px;border:1px solid var(--rule);border-radius:999px;padding:2px 10px}
+.more{font-weight:700;font-size:15px}
+</style>
+<section class="sec band" id="projects">
+ <div class="wrap">
+  <h2><span class="en">Projects</span><span class="fr">Projets</span></h2>
+  <p class="sub"><span class="en">Each card opens a short case study: the business problem, the data, the steps, the result and what I would recommend.</span><span class="fr">Chaque carte ouvre une courte étude de cas : le problème business, les données, les étapes, le résultat et mes recommandations.</span></p>
+  <div class="grid" id="cards"></div>
+ </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.panel{background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,30px)}
+.tools{display:grid;gap:16px}
+.tools h3{font-size:15px;color:var(--mute);font-weight:700;margin-bottom:6px}
+.tools .chips span{font-size:15px;padding:4px 14px;background:var(--bg);border-color:transparent}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section class="sec band" id="about" style="padding-top:0">
+ <div class="wrap two">
+  <div class="panel">
+   <h2><span class="en">About</span><span class="fr">À propos</span></h2>
+   <p><span class="en">I clean and combine data from several sources, analyse it with SQL and Python, and present the results in dashboards and short write-ups that people outside data can use.</span><span class="fr">Je nettoie et combine des données issues de plusieurs sources, je les analyse avec SQL et Python, et je présente les résultats dans des tableaux de bord et des synthèses courtes, utilisables par des personnes hors data.</span></p>
+   <p><span class="en">I am completing a double degree: an MSc in Digital Business &amp; Data Management at Audencia (Nantes) and a Master in Business Analytics &amp; Data Science at UIR (Rabat). Before that, I studied business in Toronto, Canada. I work in French and English.</span><span class="fr">Je suis en double diplôme : un MSc in Digital Business &amp; Data Management à Audencia (Nantes) et un Master Business Analytics &amp; Data Science à l'UIR (Rabat). Auparavant, j'ai étudié le business à Toronto, au Canada. Je travaille en français et en anglais.</span></p>
+  </div>
+  <div class="panel tools" id="tools">
+   <h2><span class="en">Tools</span><span class="fr">Outils</span></h2>
+   <div><h3><span class="en">Analysis and BI</span><span class="fr">Analyse et BI</span></h3><div class="chips"><span>SQL (PostgreSQL)</span><span>Power BI</span><span>Excel</span></div></div>
+   <div><h3><span class="en">Programming</span><span class="fr">Programmation</span></h3><div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>scikit-surprise</span></div></div>
+   <div><h3>Machine learning</h3><div class="chips"><span>Classification</span><span>Clustering (K-Means)</span><span><span class="en">Recommendation</span><span class="fr">Recommandation</span></span></div></div>
+   <div><h3><span class="en">Environment</span><span class="fr">Environnement</span></h3><div class="chips"><span>Altair AI Studio</span><span>Jupyter</span><span>Google Colab</span><span>GitHub</span><span><span class="en">AI coding assistants</span><span class="fr">Assistants de code IA</span></span></div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+.case{display:none}
+.case.on{display:block}
+body.reading #home{display:none}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;margin-bottom:18px}
+.case h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+.case .chips{margin:16px 0 26px}
+.exec{background:var(--ink);color:var(--bg);border-radius:18px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px}
+.exec h3{font-size:14px;opacity:.75;font-weight:700;margin-bottom:6px}
+.exec p{margin:0}
+.exec .big{font-size:clamp(36px,5vw,52px);font-weight:800;line-height:1;color:var(--brick)}
+.body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:clamp(24px,4vw,48px)}
+.body h2{font-size:24px;margin:26px 0 8px}
+.body h2:first-child{margin-top:0}
+.body p,.body li{max-width:62ch}
+.body ul{padding-left:20px;margin:0}
+.fig{background:var(--panel);border-radius:18px;padding:clamp(16px,3vw,26px);margin-bottom:20px}
+.fig h3{font-size:18px;margin-bottom:12px}
+.fig img{width:100%;border-radius:8px;display:block;background:#fff}
+.cap{font-size:13px;color:var(--mute);margin:10px 0 0}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.bar{height:20px;background:var(--bg);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
+.row.hi .bar i{background:var(--brick)}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+.code{margin-top:24px}
+@media(max-width:860px){.body{grid-template-columns:1fr}}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.4em}}
+</style>
+<section class="case band" id="case" aria-live="polite"></section>
+
+<style>
+.foot{background:var(--ink);color:var(--bg)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.foot h2{font-size:clamp(28px,3.6vw,42px)}
+.foot .btn{border-color:var(--bg)}
+.foot .btn.main{background:var(--bg);color:var(--ink)}
+</style>
+<footer class="foot band" id="contact">
+ <div class="wrap">
+  <div><h2><span class="en">Hiring a data intern for May 2027?</span><span class="fr">Vous recrutez un stagiaire data pour mai 2027 ?</span></h2><p style="margin:8px 0 0"><span class="en">Data Analyst, Business Analyst or Data Scientist · 6 months · France</span><span class="fr">Stage en tant que Data Analyst, Business Analyst ou Data Scientist · 6 mois · en France</span></p></div>
+  <div class="cta"><a class="btn main" href="https://linkedin.com/in/jos%C3%A9-joumas-b0638019b"><span class="en">Message me on LinkedIn</span><span class="fr">Écrivez-moi sur LinkedIn</span></a><a class="btn" href="mailto:josejoumas.contact@gmail.com">josejoumas.contact@gmail.com</a><a class="btn" href="https://github.com/joumadjose-lang">GitHub</a></div>
+ </div>
+</footer>
+
+<script>
+{
+const P=[
+{id:"churn",tag:{en:"Telecom · Customer churn prediction",fr:"Télécom · Prédiction du churn client"},title:{en:"Telecom customer churn prediction",fr:"Prédiction du départ des clients d'un opérateur télécom"},short:{en:"Which customers are about to cancel their subscription?",fr:"Quels clients sont sur le point de résilier leur abonnement ?"},res:{en:"The model flagged 88% of the customers who actually left.",fr:"Le modèle a repéré 88 % des clients réellement partis."},img:"img/churn.jpg",imgAlt:{en:"ROC curves of the four models",fr:"Courbes ROC des quatre modèles"},tools:["Altair AI Studio","Logistic Regression","Random Forest","k-NN","Decision Tree"],
+ exec:[[{en:"Business problem",fr:"Problème business"},{en:"The operator only learns that a customer is unhappy when the customer cancels: 26.5% of customers left.",fr:"L'opérateur n'apprend qu'un client est mécontent qu'au moment où il résilie : 26,5 % des clients sont partis."}],[{en:"Result",fr:"Résultat"},"88%",{en:"of the customers who actually left were flagged: 328 of 374 in the test set.",fr:"des clients réellement partis ont été repérés : 328 sur 374 dans l'échantillon de test."}],[{en:"Impact",fr:"Impact"},{en:"Retention offers go to the customers at risk instead of to everyone.",fr:"Les offres de fidélisation vont aux clients à risque plutôt qu'à tous les clients."}]],
+ problem:{en:"A telecom operator only finds out that a customer is unhappy when the customer cancels. Sending a retention offer to every customer wastes money; sending none loses revenue. The company needs to know which customers to contact.",fr:"Un opérateur télécom n'apprend qu'un client est mécontent qu'au moment où il résilie. Envoyer une offre de fidélisation à tous les clients coûte cher ; n'en envoyer aucune fait perdre du chiffre d'affaires. L'entreprise doit savoir quels clients contacter."},
+ data:{en:"IBM Telco Customer Churn: 7,043 customers and 21 columns covering the customer, the services they used and their account (contract, tenure, monthly charges, payment method).",fr:"IBM Telco Customer Churn : 7 043 clients et 21 colonnes sur le client, les services utilisés et son compte (contrat, ancienneté, facture mensuelle, moyen de paiement)."},
+ steps:{en:["Removed the customer ID and filled 11 empty TotalCharges values with 0 (new customers not yet billed).","Coded categories as 0/1 columns, split the data 80/20 keeping 26.5% of leavers in both parts, and scaled the numbers on the training set only.","Balanced the training set so the models learned what leavers looked like, then trained four models on the same data.","Compared them on 1,409 customers they had never seen, ranking first by AUC, then by recall."],fr:["J'ai supprimé l'identifiant client et remplacé les 11 valeurs vides de TotalCharges par 0 (nouveaux clients pas encore facturés).","J'ai codé les catégories en colonnes 0/1, séparé les données 80/20 en gardant 26,5 % de partants dans chaque partie, et mis les nombres à l'échelle sur les données d'entraînement uniquement.","J'ai rééquilibré les données d'entraînement pour que les modèles apprennent le profil des partants, puis entraîné quatre modèles sur les mêmes données.","Je les ai comparés sur 1 409 clients qu'ils n'avaient jamais vus, d'abord selon l'AUC, puis selon le rappel."]},
+ charts:[{t:{en:"Share of leaving customers each model caught",fr:"Part des clients partants repérés par chaque modèle"},u:"%",max:100,d:[[{en:"Logistic Regression",fr:"Régression logistique"},87.7,1],["k-NN",82.1],[{en:"Decision Tree",fr:"Arbre de décision"},80.5],["Random Forest",75.7]],c:{en:"Test set of 1,409 customers, 374 of whom left. Logistic Regression was chosen: it had the highest AUC (0.846) and the highest recall.",fr:"Échantillon de test de 1 409 clients, dont 374 partis. La régression logistique a été retenue : elle avait la meilleure AUC (0,846) et le meilleur rappel."}},{t:{en:"Churn rate by contract type",fr:"Taux de départ par type de contrat"},u:"%",max:50,d:[[{en:"Month-to-month",fr:"Au mois"},42.7,1],[{en:"One year",fr:"Un an"},11.3],[{en:"Two years",fr:"Deux ans"},2.8]],c:{en:"The same pattern appeared for first-year customers (47%) and fiber optic subscribers (42%).",fr:"On retrouvait la même tendance chez les clients en première année (47 %) et les abonnés fibre (42 %)."}}],
+ fig:{src:"img/churn_tree.jpg",alt:{en:"Decision tree splitting on contract, fiber optic and tenure",fr:"Arbre de décision selon le contrat, la fibre et l'ancienneté"},t:{en:"What drove churn, as found by the decision tree",fr:"Ce qui expliquait les départs, selon l'arbre de décision"}},
+ recs:{en:["Recommended giving month-to-month customers a reason to move to a 1- or 2-year contract.","Recommended looking after new customers during their first year, when the risk was highest.","Recommended bundling Tech Support and Online Security with fiber: churn was 14% with both and 55% with neither.","Recommended encouraging automatic payment instead of electronic check."],fr:["J'ai recommandé de donner aux clients au mois une raison de passer à un contrat d'un ou deux ans.","J'ai recommandé d'accompagner les nouveaux clients pendant leur première année, quand le risque était le plus élevé.","J'ai recommandé d'associer l'assistance technique et la sécurité en ligne à la fibre : le taux de départ était de 14 % avec les deux et de 55 % sans aucun.","J'ai recommandé d'encourager le prélèvement automatique plutôt que le chèque électronique."]},
+ limits:{en:"Of the 700 customers the model flagged, 328 actually left and 372 stayed, so more than half of the flags were false alarms and a retention offer sent to every flagged customer would have been paid to 372 people who did not need it. Next steps: cut these false alarms without missing more leavers, by adding data the dataset lacked (such as usage and customer-service history) and tuning the model on the cost of a wrong flag; then try each offer on a small group before rolling it out, to measure its effect.",fr:"Sur les 700 clients repérés par le modèle, 328 sont réellement partis et 372 sont restés : plus de la moitié des alertes étaient fausses, et une offre de fidélisation envoyée à tous les clients repérés aurait été payée à 372 personnes qui n'en avaient pas besoin. Prochaines étapes : réduire ces fausses alertes sans manquer plus de partants, en ajoutant des données absentes du jeu de données (comme l'historique d'utilisation et du service client) et en ajustant le modèle selon le coût d'une erreur ; puis tester chaque offre sur un petit groupe avant de la généraliser, pour mesurer son effet."},
+ repo:"https://github.com/joumadjose-lang/telco-customer-churn-prediction"},
+{id:"segments",tag:{en:"Retail · Customer segmentation",fr:"Distribution · Segmentation client"},title:{en:"Retail customer segmentation with K-Means",fr:"Segmentation des clients d'un distributeur avec K-Means"},short:{en:"Which groups of customers exist, and how should each be targeted?",fr:"Quels groupes de clients existent, et comment cibler chacun ?"},res:{en:"4 segments, each given its own marketing, pricing and retention plan.",fr:"4 segments, chacun avec son plan marketing, prix et fidélisation."},img:"img/segments.jpg",imgAlt:{en:"PCA chart of the four customer clusters",fr:"Graphique ACP des quatre groupes de clients"},tools:["Altair AI Studio","K-Means","PCA","Elbow method","Davies-Bouldin"],
+ exec:[[{en:"Business problem",fr:"Problème business"},{en:"The retailer sends the same campaign to everyone; about 15% accepted the last one.",fr:"Le distributeur envoie la même campagne à tous ses clients ; environ 15 % ont accepté la dernière."}],[{en:"Result",fr:"Résultat"},"4",{en:"segments turned into personas, with campaign response ranging from 30.5% to 9.3%.",fr:"segments traduits en personas, avec un taux de réponse aux campagnes allant de 30,5 % à 9,3 %."}],[{en:"Impact",fr:"Impact"},{en:"Each group gets the channel, price and products that fit it.",fr:"Chaque groupe reçoit le canal, le prix et les produits qui lui correspondent."}]],
+ problem:{en:"A food and wine retailer sells in stores, online and through a paper catalogue, but treats every customer the same way. It needs to know which groups of customers exist so that each one can get its own marketing.",fr:"Un distributeur alimentaire et de vins vend en magasin, en ligne et par catalogue papier, mais traite tous ses clients de la même façon. Il doit savoir quels groupes de clients existent pour adapter son marketing à chacun."},
+ data:{en:"Customer Personality Analysis (Kaggle): 2,240 customers and 29 columns on income, family, spending by product, purchases by channel and answers to past campaigns.",fr:"Customer Personality Analysis (Kaggle) : 2 240 clients et 29 colonnes sur le revenu, la famille, les dépenses par produit, les achats par canal et les réponses aux campagnes passées."},
+ steps:{en:["Removed 182 duplicate customers, 3 impossible ages and 1 extreme income, and filled 24 missing incomes: 2,054 customers were left.","Created four summary columns (age, total spend, children, total purchases) and kept 6 columns describing value, family, activity and price sensitivity.","Ran K-Means for 2 to 10 groups and chose 4 with the elbow method and the Davies-Bouldin index.","Described each group in its original units and turned it into a persona with actions."],fr:["J'ai supprimé 182 clients en double, 3 âges impossibles et 1 revenu extrême, et complété 24 revenus manquants : il restait 2 054 clients.","J'ai créé quatre colonnes de synthèse (âge, dépense totale, enfants, nombre d'achats) et gardé 6 colonnes décrivant la valeur, la famille, l'activité et la sensibilité au prix.","J'ai lancé K-Means pour 2 à 10 groupes et choisi 4 groupes avec la méthode du coude et l'indice de Davies-Bouldin.","J'ai décrit chaque groupe dans ses unités d'origine et l'ai traduit en persona avec des actions."]},
+ charts:[{t:{en:"Share who accepted the last campaign",fr:"Part ayant accepté la dernière campagne"},u:"%",max:35,d:[["Affluent Connoisseurs",30.5,1],["Deal-Hunting Families",19.0],["Established Family Shoppers",11.0],["Budget-Conscious Households",9.3]],c:{en:"The campaign answer was not used to build the segments, yet it differed sharply between them.",fr:"La réponse à la campagne n'a pas servi à construire les segments, et pourtant elle variait fortement d'un segment à l'autre."}},{t:{en:"Size of each segment",fr:"Taille de chaque segment"},u:"",max:1000,dec:0,d:[["Affluent Connoisseurs",440],["Deal-Hunting Families",210],["Established Family Shoppers",491],["Budget-Conscious Households",913,1]],c:{en:"Number of customers out of 2,054.",fr:"Nombre de clients sur 2 054."}}],
+ fig:{src:"img/segments.jpg",alt:{en:"PCA scatter of customers coloured by segment",fr:"Nuage de points ACP des clients, coloré par segment"},t:{en:"The four segments, drawn on two axes (PCA)",fr:"Les quatre segments, représentés sur deux axes (ACP)"}},
+ recs:{en:["Affluent Connoisseurs: catalogue and personal invitations first, full price, premium wine and meat, a VIP club.","Deal-Hunting Families: email and web offers, coupons and multi-buy, family packs, a points programme.","Established Family Shoppers: personal recommendations instead of generic campaigns, wine bundles, reorder reminders.","Budget-Conscious Households: low-cost digital channels only, an entry-price range, a simpler checkout."],fr:["Affluent Connoisseurs : catalogue et invitations personnelles en priorité, plein tarif, vins et viandes premium, un club VIP.","Deal-Hunting Families : offres par e-mail et sur le web, coupons et lots, packs familiaux, un programme de points.","Established Family Shoppers : recommandations personnalisées plutôt que campagnes génériques, lots de vins, rappels de réachat.","Budget-Conscious Households : canaux numériques peu coûteux uniquement, une gamme premier prix, un paiement en ligne simplifié."]},
+ limits:{en:"The segments were a snapshot of customers at one moment, and customers change. Next steps: re-run the clustering regularly and compare each action with a control group given the usual campaign.",fr:"Les segments étaient une photographie des clients à un moment donné, et les clients évoluent. Prochaines étapes : relancer le clustering régulièrement et comparer chaque action à un groupe témoin qui reçoit la campagne habituelle."},
+ repo:"https://github.com/joumadjose-lang/customer-segmentation-kmeans"},
+{id:"hotels",tag:{en:"Travel · Recommendation system",fr:"Voyage · Système de recommandation"},title:{en:"Hotel review rating prediction on TripAdvisor data",fr:"Prédiction des notes d'avis d'hôtels sur des données TripAdvisor"},short:{en:"Whose hotel review should a traveller trust, and what rating would they give?",fr:"À quel avis d'hôtel un voyageur peut-il se fier, et quelle note donnerait-il ?"},res:{en:"Reviews were weighted by author reputation; SVD beat the simple average.",fr:"Les avis ont été pondérés par la réputation de leur auteur ; SVD a fait mieux que la simple moyenne."},img:"img/hotels_card.jpg",imgAlt:{en:"Distribution of TripAdvisor ratings from 1 to 5 stars",fr:"Répartition des notes TripAdvisor de 1 à 5 étoiles"},tools:["Python","pandas","scikit-surprise","KNN","SVD","NMF","Colab"],
+ exec:[[{en:"Business problem",fr:"Problème business"},{en:"A one-off reviewer weighs as much as a traveller who has stayed in dozens of hotels.",fr:"Un auteur occasionnel pèse autant qu'un voyageur qui a séjourné dans des dizaines d'hôtels."}],[{en:"Result",fr:"Résultat"},"1.03",{en:"RMSE for SVD, against 1.10 for always predicting the average rating.",fr:"de RMSE pour SVD, contre 1,10 en prédisant toujours la note moyenne."}],[{en:"Impact",fr:"Impact"},{en:"Travellers see the most experienced reviews first, plus a personal rating estimate.",fr:"Les voyageurs voient d'abord les avis des auteurs les plus expérimentés, et une estimation personnalisée de leur note."}]],
+ problem:{en:"On a booking platform, every review counts the same: a one-off reviewer weighs as much as a frequent traveller. Travellers need to know which reviews to trust, and what rating they would probably give a hotel before booking it.",fr:"Sur une plateforme de réservation, chaque avis compte autant : un auteur occasionnel pèse autant qu'un grand voyageur. Les voyageurs ont besoin de savoir à quels avis se fier, et quelle note ils donneraient probablement à un hôtel avant de le réserver."},
+ data:{en:"HotelRec: more than 50 million TripAdvisor reviews. The run reported here used the first 5,000,000 (4,851,138 kept after cleaning, from 3,736,804 authors).",fr:"HotelRec : plus de 50 millions d'avis TripAdvisor. L'analyse présentée ici a utilisé les 5 000 000 premiers (4 851 138 conservés après nettoyage, rédigés par 3 736 804 auteurs)."},
+ steps:{en:["Removed reviews without an author or a rating and placeholder authors, and extracted each hotel's name and location from its URL.","Built a reputation level: each new hotel added 1 point, and each repeat review of the same hotel added less (1/2, 1/3 and so on).","Trained KNN, SVD and NMF on 70% of the ratings and tested them on the other 30%, with RMSE and MAE.","Repeated the test keeping only authors with at least 1 to 10 reviews."],fr:["J'ai supprimé les avis sans auteur ou sans note et les auteurs fictifs, et extrait le nom et la ville de chaque hôtel depuis son URL.","J'ai construit un niveau de réputation : chaque nouvel hôtel ajoutait 1 point, et chaque avis répété sur le même hôtel ajoutait moins (1/2, 1/3, etc.).","J'ai entraîné KNN, SVD et NMF sur 70 % des notes et je les ai testés sur les 30 % restants, avec la RMSE et la MAE.","J'ai refait le test en ne gardant que les auteurs ayant écrit au moins 1 à 10 avis."]},
+ charts:[{t:{en:"Prediction error on all authors (lower is better)",fr:"Erreur de prédiction sur tous les auteurs (plus bas = mieux)"},u:"",max:1.3,dec:2,d:[[{en:"Simple guess (average)",fr:"Simple moyenne"},1.10],["SVD",1.03,1],["KNN",1.13],["NMF",1.17]],c:{en:"RMSE in stars. SVD was the only model that beat always predicting the average rating (4.19). These figures came from a run made before a fix to how hotel names were read, and that run has not been repeated since.",fr:"RMSE en étoiles. SVD était le seul modèle à faire mieux que la note moyenne prédite systématiquement (4,19). Ces chiffres proviennent d'une analyse faite avant une correction de la lecture des noms d'hôtels, et cette analyse n'a pas été relancée depuis."}}],
+ fig:{src:"img/hotels.jpg",alt:{en:"Bar charts of ratings, author activity and average rating by author activity",fr:"Graphiques des notes, de l'activité des auteurs et de la note moyenne selon l'activité"},t:{en:"Ratings were strongly positive",fr:"Les notes étaient très positives"}},
+ recs:{en:["Recommended ranking a hotel's reviews by author level, so that experienced travellers came first.","Recommended using SVD for personal rating estimates, with more information about each author to improve it."],fr:["J'ai recommandé de classer les avis d'un hôtel selon le niveau de leur auteur, pour que les voyageurs expérimentés apparaissent en premier.","J'ai recommandé d'utiliser SVD pour les estimations de note personnalisées, en ajoutant plus d'informations sur chaque auteur pour l'améliorer."]},
+ limits:{en:"The main limit came from the dataset itself: most HotelRec users wrote only one review, so the models had little history to learn each person's taste, and even the best one (SVD) only slightly beat predicting the average rating. Next step: use the text of the reviews to improve the predictions.",fr:"La principale limite venait du jeu de données lui-même : la plupart des utilisateurs de HotelRec n'avaient écrit qu'un seul avis, donc les modèles avaient peu d'historique pour apprendre les goûts de chacun, et même le meilleur (SVD) ne faisait que légèrement mieux que la note moyenne. Prochaine étape : utiliser le texte des avis pour améliorer les prédictions."},
+ built:{en:"The idea, the objectives and the analytical choices were mine: what to measure, how to score a reviewer's reputation, which models to compare and how to read the results. The code was written with the help of an AI assistant, under my supervision: I defined each step, reviewed and ran the code, and checked that every result answered the project's objectives.",fr:"L'idée, les objectifs et les choix d'analyse étaient les miens : quoi mesurer, comment noter la réputation d'un auteur, quels modèles comparer et comment lire les résultats. Le code a été écrit avec l'aide d'un assistant IA, sous ma supervision : j'ai défini chaque étape, relu et exécuté le code, et vérifié que chaque résultat répondait aux objectifs du projet."},
+ repo:"https://github.com/joumadjose-lang/hotel-review-rating-prediction"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=i=>document.getElementById(i);
+let L='en';
+const t=x=>x&&typeof x==='object'&&!Array.isArray(x)?x[L]:x;
+const W={en:{read:"Read the case study →",back:"← All projects",prob:"Business problem",data:"Data",steps:"Steps",recs:"Recommendations",lim:"Limits and next steps",built:"How this project was built",code:"See the code on GitHub"},fr:{read:"Lire l'étude de cas →",back:"← Tous les projets",prob:"Problème business",data:"Données",steps:"Étapes",recs:"Recommandations",lim:"Limites et prochaines étapes",built:"Comment ce projet a été réalisé",code:"Voir le code sur GitHub"}};
+const num=(v,d)=>v.toLocaleString(L==='fr'?'fr-FR':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const big=v=>L==='fr'?String(v).replace('.',',').replace('%',' %'):v;
+$('count-p').textContent=P.length;
+function cards(){$('cards').innerHTML=P.map(p=>`<a class="card" href="#${p.id}"><img src="${p.img}" alt="${esc(t(p.imgAlt))}" loading="lazy"><div class="in"><span class="tag">${esc(t(p.tag))}</span><h3>${esc(t(p.title))}</h3><p>${esc(t(p.short))}</p><p class="res">${esc(t(p.res))}</p><div class="chips">${p.tools.slice(0,4).map(x=>`<span>${esc(x)}</span>`).join('')}</div><span class="more">${W[L].read}</span></div></a>`).join('')}
+const bars=c=>`<div class="fig"><h3>${esc(t(c.t))}</h3>${c.d.map(r=>`<div class="row${r[2]?' hi':''}"><span>${esc(t(r[0]))}</span><div class="bar"><i style="width:${(r[1]/c.max*100).toFixed(1)}%"></i></div><b>${num(r[1],c.dec??1)}${c.u?(L==='fr'?' ':'')+c.u:''}</b></div>`).join('')}<p class="cap">${esc(t(c.c))}</p></div>`;
+function show(keep){
+ const id=location.hash.slice(1),p=P.find(x=>x.id===id),el=$('case'),w=W[L];
+ if(!p){document.body.classList.remove('reading');el.classList.remove('on');el.innerHTML='';return}
+ document.body.classList.add('reading');el.classList.add('on');
+ el.innerHTML=`<div class="wrap"><a class="back" href="#projects">${w.back}</a><p class="tag" style="margin:0 0 8px">${esc(t(p.tag))}</p><h1>${esc(t(p.title))}</h1><div class="chips">${p.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+ <div class="exec">${p.exec.map(e=>e.length===3?`<div><h3>${esc(t(e[0]))}</h3><div class="big">${esc(big(e[1]))}</div><p>${esc(t(e[2]))}</p></div>`:`<div><h3>${esc(t(e[0]))}</h3><p>${esc(t(e[1]))}</p></div>`).join('')}</div>
+ <div class="body"><div><h2>${w.prob}</h2><p>${esc(t(p.problem))}</p><h2>${w.data}</h2><p>${esc(t(p.data))}</p><h2>${w.steps}</h2><ul>${t(p.steps).map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h2>${w.recs}</h2><ul>${t(p.recs).map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h2>${w.lim}</h2><p>${esc(t(p.limits))}</p>${p.built?`<h2>${w.built}</h2><p>${esc(t(p.built))}</p>`:''}<a class="btn main code" href="${p.repo}">${w.code}</a></div>
+ <div>${p.charts.map(bars).join('')}<div class="fig"><h3>${esc(t(p.fig.t))}</h3><img src="${p.fig.src}" alt="${esc(t(p.fig.alt))}"></div></div></div></div>`;
+ if(!keep)scrollTo(0,0);
+}
+function setL(l){L=l;document.documentElement.dataset.l=l;document.documentElement.lang=l;$('b-en').setAttribute('aria-pressed',l==='en');$('b-fr').setAttribute('aria-pressed',l==='fr');try{localStorage.setItem('jj-lang',l)}catch(e){}cards();show(true)}
+$('b-en').addEventListener('click',()=>setL('en'));
+$('b-fr').addEventListener('click',()=>setL('fr'));
+addEventListener('hashchange',()=>show());
+let saved='en';try{saved=localStorage.getItem('jj-lang')||((navigator.language||'').startsWith('fr')?'fr':'en')}catch(e){}
+setL(saved);
+}
+</script>
+</body>
+</html>
