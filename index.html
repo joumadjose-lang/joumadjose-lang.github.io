@@ -5,111 +5,169 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>José Joumas data portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#211e1b);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5f5a53,#aaa39a);--rule:light-dark(#cfcac2,#38332e);--brick:light-dark(#c8371e,#f0684e);--tint:light-dark(#f4dfd9,#3a201a)}
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#24201d);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5f5a53,#aaa39a);--rule:light-dark(#cfcac2,#38332e);--brick:light-dark(#c8371e,#f0684e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
-a{color:inherit}
-.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
-.btn.main{background:var(--ink);color:var(--bg)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.12;margin:0;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}button,select,input{font:inherit;color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
 [data-l=en] .fr,[data-l=fr] .en{display:none}
-.lang{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
-.lang button{font:700 13px "Schibsted Grotesk",sans-serif;border:0;background:none;color:var(--ink);padding:0 12px;min-height:34px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:13px;border:1px solid var(--rule);border-radius:999px;padding:2px 11px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-block:12px}
-.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
-.top b{font-size:18px}
-.top nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:500}
-.top nav a{text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between}
+.top b{font-size:18px;font-weight:600}.top b a{text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:2px 20px;font-weight:500;font-size:15px}
+.top nav a{text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .top nav a:hover{color:var(--brick)}
+.lang{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{font-weight:600;font-size:13px;border:0;background:none;padding:0 13px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){.top .wrap{position:relative}.top b{min-height:36px}.lang{position:absolute;right:0;top:-3px}.top nav{width:100%;justify-content:space-between}}
 </style>
 <header class="top band">
  <div class="wrap">
-  <b>José Joumas</b>
+  <b><a href="#home">José Joumas</a></b>
   <nav><a href="#projects"><span class="en">Projects</span><span class="fr">Projets</span></a><a href="#about"><span class="en">About</span><span class="fr">À propos</span></a><a href="#tools"><span class="en">Tools</span><span class="fr">Outils</span></a><a href="#contact">Contact</a><span class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-fr" aria-pressed="false">FR</button></span></nav>
  </div>
 </header>
 
 <main id="home">
 <style>
-.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
-.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
-.avatar{width:80px;height:80px;border-radius:50%;object-fit:cover;flex:none;display:block}
-.role{font-weight:700}.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
-.avail i{width:9px;height:9px;border-radius:50%;background:var(--brick)}
-.hero h1{font-size:clamp(36px,5.4vw,58px)}
-.hero h1 em{font-style:normal;color:var(--brick)}
-.pitch{font-size:18px;max-width:56ch;margin:18px 0 26px}
+.hero{padding-top:clamp(12px,2vw,28px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,48px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}
+.who b{display:block;font-size:20px;font-weight:600;line-height:1.3}.who span{color:var(--brick);font-weight:500}
+.hero h1{font-size:clamp(34px,4.2vw,52px)}
+.pitch{font-size:17px;max-width:52ch;margin:18px 0 26px}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
-.board{background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,28px);display:grid;gap:18px}
-.board div{border-top:2px solid var(--ink);padding-top:10px}
-.board strong{display:block;font-size:clamp(40px,6vw,60px);line-height:1;font-weight:800}
-.board div:first-child strong{color:var(--brick)}
-.board div>span{font-size:15px;color:var(--mute)}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.play{position:relative}
+#dots{display:block;width:100%;height:clamp(290px,40vw,500px);touch-action:pan-y}
+#says{display:flex;gap:16px;align-items:center;min-height:76px}
+#says strong{flex:none;font-size:clamp(36px,4.4vw,56px);font-weight:700;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+#says span{max-width:30ch;line-height:1.4}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pick button{border:2px solid var(--rule);background:none;border-radius:999px;min-height:44px;padding:0 16px;font-size:14px;font-weight:500;cursor:pointer}
+.pick button:hover{border-color:var(--ink)}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="hero band">
  <div class="wrap">
   <div>
-   <div class="who">
-    <img class="avatar" src="img/photo.jpg" alt="José Joumas">
-    <div><div class="role">Data Analyst · Business Analyst · Data Scientist</div></div>
-   </div>
-   <h1><span class="en">I turn business data into <em>decisions</em> a team can act on.</span><span class="fr">Je transforme les données en <em>décisions</em> concrètes pour les entreprises.</span></h1>
+   <div class="who"><img class="avatar" src="img/photo.jpg" alt="José Joumas"><div><b>José Joumas</b><span>Data Portfolio</span></div></div>
+   <h1><span class="en">I turn business data into decisions a team can act on.</span><span class="fr">Je transforme les données en décisions concrètes pour les entreprises.</span></h1>
    <p class="pitch"><span class="en">Each project here starts from a business question, finds the answer in the data and ends with what the company should do next.</span><span class="fr">Chaque projet part d'une question business, trouve la réponse dans les données et se termine par ce que l'entreprise devrait faire ensuite.</span></p>
-   <div class="cta"><a class="btn main" href="#projects"><span class="en">See the projects</span><span class="fr">Voir les projets</span></a><a class="btn" href="https://linkedin.com/in/jos%C3%A9-joumas-b0638019b">LinkedIn</a><a class="btn" href="https://github.com/joumadjose-lang">GitHub</a></div>
+   <div class="cta"><a class="btn main" href="#projects"><span class="en">Try the projects</span><span class="fr">Essayer les projets</span></a><a class="btn" href="https://linkedin.com/in/jos%C3%A9-joumas-b0638019b">LinkedIn</a><a class="btn" href="https://github.com/joumadjose-lang">GitHub</a></div>
   </div>
-  <div class="board" aria-label="Key results / Résultats clés">
-   <div><strong><span class="en">88%</span><span class="fr">88 %</span></strong><span><span class="en">of leaving telecom customers flagged before they left</span><span class="fr">des clients télécom partants repérés avant leur départ</span></span></div>
-   <div><strong>4</strong><span><span class="en">retail customer segments, each with its own marketing plan</span><span class="fr">segments de clients en distribution, chacun avec son plan marketing</span></span></div>
-   <div><strong id="count-p">3</strong><span><span class="en">end-to-end projects, from raw data to recommendation</span><span class="fr">projets complets, des données brutes à la recommandation</span></span></div>
+  <div class="play">
+   <canvas id="dots" role="img" aria-label="2,054 dots that form a chart from each project"></canvas>
+   <div id="says" aria-live="off"></div>
+   <div class="pick" id="pick" role="group" aria-label="Projects / Projets"></div>
   </div>
  </div>
 </section>
 
 <style>
-.sec h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
-.sub{color:var(--mute);margin:0 0 26px;max-width:60ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
-.card{background:var(--panel);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
-.card:hover{transform:translateY(-4px)}
-.card img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;padding:8px;display:block;border-bottom:1px solid var(--rule)}
-.card .in{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
-.tag{font-size:13px;font-weight:700;color:var(--brick)}
-.card h3{font-size:22px}
-.card p{margin:0;color:var(--mute);font-size:15px}
-.card .res{color:var(--ink);font-weight:500}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.chips span{font-size:13px;border:1px solid var(--rule);border-radius:999px;padding:2px 10px}
-.more{font-weight:700;font-size:15px}
+.sec h2{font-size:clamp(30px,4vw,46px);margin-bottom:10px}
+.sub{color:var(--mute);margin:0 0 28px;max-width:62ch}
+.proj{--fg:#141210;--ac:#c8371e;--well:#ffffff8c;--line:#14121033;--on:#fff;background:var(--b);color:var(--fg);border-radius:28px;padding:clamp(20px,3.2vw,44px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(22px,3.4vw,52px);margin-bottom:22px;color-scheme:light}
+.proj.churn{--b:#171513;--fg:#eeeae4;--ac:#f0684e;--well:#262220;--line:#ffffff2e;--on:#171513;color-scheme:dark;box-shadow:inset 0 0 0 1px #ffffff1f}
+.proj.segments{--b:#c9d8f4;--ac:#1f56b8}
+.proj.hotels{--b:#f0b429;--ac:#a82a14}
+.proj.olist{--b:#0b6b3a;--fg:#f4f7f2;--ac:#ffd91a;--well:#075029;--line:#ffffff38;--on:#141210;color-scheme:dark}
+.proj .tag{font-size:14px;font-weight:500;opacity:.85}
+.proj h3{font-size:clamp(23px,2.3vw,31px);margin:8px 0 14px}
+.proj p{margin:0 0 12px}.proj .res{font-weight:600}
+.proj .chips{margin:18px 0 22px}.proj .chips span{border-color:var(--line)}
+.info{display:flex;flex-direction:column;align-items:flex-start}
+@media(min-width:901px){.info{position:sticky;top:92px;align-self:start}}
+.proj .btn{background:var(--fg);color:var(--b);border-color:var(--fg)}
+.tool{background:var(--well);border-radius:20px;padding:clamp(16px,2vw,26px);align-self:stretch}
+.tool h4{margin:0 0 16px;font-size:18px;font-weight:600;line-height:1.3}
+.tool .note{font-size:13px;margin:14px 0 0;opacity:.8}
+.seg{border:0;padding:0;margin:0 0 12px}.seg legend{font-size:14px;padding:0;margin-bottom:6px;opacity:.85}
+.seg div{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:none;border-radius:999px;min-height:44px;padding:0 15px;font-size:14px;font-weight:500;cursor:pointer}
+.opt:hover{border-color:var(--fg)}
+.opt[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.tool .big{font-size:clamp(42px,5.4vw,68px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--ac);font-variant-numeric:tabular-nums}
+.tool :focus-visible,.proj :focus-visible{outline-color:var(--fg)}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr);border-radius:22px}}
+/* churn */
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:end}
+.ppl{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px 3px;margin-top:8px}
+.ppl svg{width:100%;display:block;fill:var(--fg);opacity:.28;transition:fill .25s,opacity .25s}
+.ppl svg.on{fill:var(--ac);opacity:1}
+.ans{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:14px 0 14px;min-height:72px}.ans p{margin:0;flex:1 1 200px;line-height:1.4}
+/* segments */
+.sg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.rng{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:14px;margin-bottom:8px}
+.rng b{font-weight:600;font-variant-numeric:tabular-nums}
+.rng input{grid-column:1/-1;width:100%;height:30px;margin:0;accent-color:var(--ac);cursor:pointer}
+.sg canvas{width:100%;height:250px;display:block}
+.sg .nm{font-size:21px;font-weight:600;line-height:1.2;margin:4px 0 6px}
+.who4{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;box-shadow:0 0 0 1.5px #fff}
+.opt.w[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:#fff}
+@media(max-width:620px){.sg{grid-template-columns:minmax(0,1fr)}}
+/* hotels */
+.ht{display:grid;gap:8px}
+.hrow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}
+.hrow .opt{min-width:112px;background:var(--fg);color:#fff;border-color:var(--fg)}
+.trk{display:flex;gap:3px;height:36px;background:#14121014;border-radius:8px;overflow:hidden}
+.trk i{display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:600;background:var(--ac);color:#fff;height:100%;overflow:hidden;animation:pop .3s}
+@keyframes pop{from{width:0}}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+/* olist */
+.ol{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px}
+.ol svg{display:block;width:100%}
+.map path{stroke:var(--b);stroke-width:2;cursor:pointer;transition:fill .2s}
+.map path:hover{fill:#fff!important}
+.pickst{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pickst select{min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--b);padding:0 14px;font-size:15px;flex:1 1 150px;max-width:260px}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin-bottom:12px}
+.kpi b{display:block;font-size:clamp(21px,2.4vw,30px);font-weight:700;line-height:1.15;color:var(--ac);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi span{font-size:14px;opacity:.9}
+#ln text,.ln text{fill:var(--fg);font-size:13px}
+.tip{font-size:14px;min-height:22px;font-weight:500}
+@media(max-width:620px){.ol{grid-template-columns:minmax(0,1fr)}.map{max-width:300px;margin:0 auto}.ch{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec band" id="projects">
  <div class="wrap">
   <h2><span class="en">Projects</span><span class="fr">Projets</span></h2>
-  <p class="sub"><span class="en">Each card opens a short case study: the business problem, the data, the steps, the result and what I would recommend.</span><span class="fr">Chaque carte ouvre une courte étude de cas : le problème business, les données, les étapes, le résultat et mes recommandations.</span></p>
-  <div class="grid" id="cards"></div>
+  <p class="sub"><span class="en">Every project has a small tool you can use here, running on the project's own data. The case study behind it covers the business problem, the data, the steps, the result and what I would recommend.</span><span class="fr">Chaque projet a un petit outil à utiliser ici, qui fonctionne avec les données du projet. L'étude de cas présente ensuite le problème business, les données, les étapes, le résultat et mes recommandations.</span></p>
+  <div id="cards"></div>
  </div>
 </section>
 
 <style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
-.panel{background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,30px)}
-.tools{display:grid;gap:16px}
-.tools h3{font-size:15px;color:var(--mute);font-weight:700;margin-bottom:6px}
-.tools .chips span{font-size:15px;padding:4px 14px;background:var(--bg);border-color:transparent}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.panel{background:var(--panel);border-radius:28px;padding:clamp(20px,3.2vw,44px)}
+.panel h2{font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+.cnt{display:flex;gap:16px;align-items:center;margin-top:28px;line-height:1.4}.cnt strong{flex:none;font-size:64px;font-weight:700;line-height:1;color:var(--brick)}
+.tools{display:grid;gap:18px;align-content:start}
+.tools h3{font-size:15px;color:var(--mute);font-weight:500;letter-spacing:0;margin-bottom:8px}
+.tools button{border:0;background:var(--bg);border-radius:999px;min-height:40px;padding:0 16px;font-size:15px;cursor:default}
+.tools button.has{cursor:pointer}.tools button.has:hover,.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#used{min-height:52px;margin:0;font-size:15px}
+#used a{font-weight:600}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec band" id="about" style="padding-top:0">
  <div class="wrap two">
@@ -117,55 +175,51 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offs
    <h2><span class="en">About</span><span class="fr">À propos</span></h2>
    <p><span class="en">I clean and combine data from several sources, analyse it with SQL and Python, and present the results in dashboards and short write-ups that people outside data can use.</span><span class="fr">Je nettoie et combine des données issues de plusieurs sources, je les analyse avec SQL et Python, et je présente les résultats dans des tableaux de bord et des synthèses courtes, utilisables par des personnes hors data.</span></p>
    <p><span class="en">I am completing a double degree: an MSc in Digital Business &amp; Data Management at Audencia (Nantes) and a Master in Business Analytics &amp; Data Science at UIR (Rabat). Before that, I studied business in Toronto, Canada. I work in French and English.</span><span class="fr">Je suis en double diplôme : un MSc in Digital Business &amp; Data Management à Audencia (Nantes) et un Master Business Analytics &amp; Data Science à l'UIR (Rabat). Auparavant, j'ai étudié le business à Toronto, au Canada. Je travaille en français et en anglais.</span></p>
+   <p class="cnt"><strong id="count-p">4</strong><span><span class="en">end-to-end projects, from raw data to recommendation</span><span class="fr">projets complets, des données brutes à la recommandation</span></span></p>
   </div>
-  <div class="panel tools" id="tools">
-   <h2><span class="en">Tools</span><span class="fr">Outils</span></h2>
-   <div><h3><span class="en">Analysis and BI</span><span class="fr">Analyse et BI</span></h3><div class="chips"><span>SQL (PostgreSQL)</span><span>Power BI</span><span>Excel</span></div></div>
-   <div><h3><span class="en">Programming</span><span class="fr">Programmation</span></h3><div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>scikit-surprise</span></div></div>
-   <div><h3>Machine learning</h3><div class="chips"><span>Classification</span><span>Clustering (K-Means)</span><span><span class="en">Recommendation</span><span class="fr">Recommandation</span></span></div></div>
-   <div><h3><span class="en">Environment</span><span class="fr">Environnement</span></h3><div class="chips"><span>Altair AI Studio</span><span>Jupyter</span><span>Google Colab</span><span>GitHub</span><span><span class="en">AI coding assistants</span><span class="fr">Assistants de code IA</span></span></div></div>
-  </div>
+  <div class="panel tools" id="tools"></div>
  </div>
 </section>
 </main>
 
 <style>
-.case{display:none}
-.case.on{display:block}
+.case{display:none}.case.on{display:block}
 body.reading #home{display:none}
-.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;margin-bottom:18px}
-.case h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
-.case .chips{margin:16px 0 26px}
-.exec{background:var(--ink);color:var(--bg);border-radius:18px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px}
-.exec h3{font-size:14px;opacity:.75;font-weight:700;margin-bottom:6px}
-.exec p{margin:0}
-.exec .big{font-size:clamp(36px,5vw,52px);font-weight:800;line-height:1;color:var(--brick)}
-.body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:clamp(24px,4vw,48px)}
-.body h2{font-size:24px;margin:26px 0 8px}
-.body h2:first-child{margin-top:0}
-.body p,.body li{max-width:62ch}
-.body ul{padding-left:20px;margin:0}
-.fig{background:var(--panel);border-radius:18px;padding:clamp(16px,3vw,26px);margin-bottom:20px}
-.fig h3{font-size:18px;margin-bottom:12px}
-.fig img{width:100%;border-radius:8px;display:block;background:#fff}
-.cap{font-size:13px;color:var(--mute);margin:10px 0 0}
-.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
-.bar{height:20px;background:var(--bg);border-radius:4px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--ink)}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;margin-bottom:14px}
+.case h1{font-size:clamp(30px,4.2vw,50px);max-width:24ch}
+.case .wrap>.tag{font-weight:500;color:var(--brick);margin:0 0 8px}
+.case .wrap>.chips{margin:16px 0 26px}
+.exec{background:var(--ink);color:var(--bg);border-radius:28px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px;margin-bottom:22px}
+.exec h3{font-size:14px;opacity:.8;font-weight:500;letter-spacing:0;margin-bottom:6px}.exec p{margin:0}
+.exec .big{font-size:clamp(36px,5vw,54px);font-weight:700;line-height:1.1;letter-spacing:-.03em}
+.case .proj{grid-template-columns:minmax(0,1fr)}
+.body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:clamp(24px,4vw,44px)}
+.body h2{font-size:23px;margin:28px 0 8px}.body h2:first-child{margin-top:0}
+.body p,.body li{max-width:62ch}.body li{margin-bottom:6px}.body ul{padding-left:20px;margin:0}
+.fig{background:var(--panel);border-radius:22px;padding:clamp(16px,3vw,28px);margin-bottom:20px}
+.fig h3{font-size:18px;margin-bottom:14px}
+.zoom{display:block;width:100%;padding:0;border:0;background:#fff;border-radius:10px;overflow:hidden;cursor:zoom-in}.zoom img{width:100%;display:block}
+.cap{font-size:14px;color:var(--mute);margin:12px 0 0}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:14px;margin:8px 0}
+.bar{height:22px;background:var(--bg);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:6px;animation:grow .8s cubic-bezier(.2,.8,.2,1)}@keyframes grow{from{width:0}}
 .row.hi .bar i{background:var(--brick)}
-.row b{text-align:right;font-variant-numeric:tabular-nums}
-.code{margin-top:24px}
-@media(max-width:860px){.body{grid-template-columns:1fr}}
-@media(max-width:480px){.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.4em}}
+.row b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.code{margin-top:26px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:34px;padding:clamp(20px,3vw,34px);border-radius:28px;background:var(--panel);text-decoration:none}
+.next:hover b{text-decoration:underline}.next span{color:var(--mute);display:block}.next b{font-size:clamp(19px,2.2vw,26px);font-weight:600;line-height:1.25}.next i{font-style:normal;font-size:34px}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh}dialog::backdrop{background:#000c}dialog img{display:block;max-width:96vw;max-height:88vh;background:#fff;border-radius:10px}dialog button{display:block;margin:0 0 8px auto;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:#fff;color:#141210;font-weight:600;cursor:pointer}
+@media(max-width:860px){.body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.6em}}
 </style>
-<section class="case band" id="case" aria-live="polite"></section>
+<section class="case band" id="case"></section>
+<dialog id="dlg"><button id="dlgx">×</button><img id="dlgi" src="data:," alt=""></dialog>
 
 <style>
 .foot{background:var(--ink);color:var(--bg)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between}
 .foot h2{font-size:clamp(28px,3.6vw,42px)}
-.foot .btn{border-color:var(--bg)}
-.foot .btn.main{background:var(--bg);color:var(--ink)}
+.foot .btn.main{background:var(--bg);color:var(--ink);border-color:var(--bg)}
 </style>
 <footer class="foot band" id="contact">
  <div class="wrap">
@@ -174,6 +228,7 @@ body.reading #home{display:none}
  </div>
 </footer>
 
+<script src="data.js"></script>
 <script>
 {
 const P=[
@@ -223,24 +278,136 @@ const P=[
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=i=>document.getElementById(i);
 let L='en';
-const t=x=>x&&typeof x==='object'&&!Array.isArray(x)?x[L]:x;
-const W={en:{read:"Read the case study →",back:"← All projects",prob:"Business problem",data:"Data",steps:"Steps",ins:"Key insights",recs:"Recommendations",lim:"Limits and next steps",built:"How this project was built",code:"See the code on GitHub"},fr:{read:"Lire l'étude de cas →",back:"← Tous les projets",prob:"Problème business",data:"Données",steps:"Étapes",ins:"Principaux enseignements",recs:"Recommandations",lim:"Limites et prochaines étapes",built:"Comment ce projet a été réalisé",code:"Voir le code sur GitHub"}};
-const num=(v,d)=>v.toLocaleString(L==='fr'?'fr-FR':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
-const big=v=>L==='fr'?String(v).replace('.',',').replace('%',' %'):v;
 $('count-p').textContent=P.length;
-function cards(){$('cards').innerHTML=P.map(p=>`<a class="card" href="#${p.id}"><img src="${p.img}" alt="${esc(t(p.imgAlt))}" loading="lazy"><div class="in"><span class="tag">${esc(t(p.tag))}</span><h3>${esc(t(p.title))}</h3><p>${esc(t(p.short))}</p><p class="res">${esc(t(p.res))}</p><div class="chips">${p.tools.slice(0,4).map(x=>`<span>${esc(x)}</span>`).join('')}</div><span class="more">${W[L].read}</span></div></a>`).join('')}
+const pull=v=>v<-3?-3+(v+3)*.35:v; // brings the few far-away customers closer so the chart stays readable
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const t=x=>x&&typeof x==='object'&&!Array.isArray(x)?x[L]:x;
+const tr=(en,fr)=>L==='fr'?fr:en;
+const W={en:{read:"Read the case study",back:"← All projects",prob:"Business problem",data:"Data",steps:"Steps",ins:"Key insights",recs:"Recommendations",lim:"Limits and next steps",built:"How this project was built",code:"See the code on GitHub",next:"Next project",zoom:"Enlarge",close:"Close"},fr:{read:"Lire l'étude de cas",back:"← Tous les projets",prob:"Problème business",data:"Données",steps:"Étapes",ins:"Principaux enseignements",recs:"Recommandations",lim:"Limites et prochaines étapes",built:"Comment ce projet a été réalisé",code:"Voir le code sur GitHub",next:"Projet suivant",zoom:"Agrandir",close:"Fermer"}};
+const num=(v,d=0)=>v.toLocaleString(L==='fr'?'fr-FR':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(v,d=0)=>num(v,d)+(L==='fr'?' %':'%');
+const big=v=>L==='fr'?String(v).replace('.',',').replace('%',' %'):v;
+const opt=(on,data,label,cls='')=>`<button type="button" class="opt ${cls}" aria-pressed="${on}" ${data}>${label}</button>`;
+
+/* ---------- the four tools: each draws itself into a box and keeps its own state ---------- */
+const S={churn:[0,0,0],seg:null,hot:[1,1,1,0,0],st:'',yr:''};
+const MAN='<svg viewBox="0 0 24 30" aria-hidden="true"><circle cx="12" cy="7" r="6.5"/><path d="M0 30a12 14 0 0 1 24 0z"/></svg>';
+const TOOL={
+ churn(el){
+  const G=[[tr('Contract','Contrat'),tr(['Month-to-month','One year','Two years'],['Au mois','Un an','Deux ans'])],[tr('Time as a customer','Ancienneté'),tr(['First year','1 to 4 years','Over 4 years'],['Première année','1 à 4 ans','Plus de 4 ans'])],[tr('Internet','Internet'),tr(['Fiber optic','DSL','None'],['Fibre','DSL','Aucun'])]];
+  el.innerHTML=`<h4>${tr('Describe a customer and see how many like them left','Décrivez un client et voyez combien de clients comme lui sont partis')}</h4>${G.map((g,i)=>`<fieldset class="seg"><legend>${g[0]}</legend><div>${g[1].map((o,j)=>opt(S.churn[i]===j,`data-i="${i}" data-j="${j}"`,o)).join('')}</div></fieldset>`).join('')}<div class="ans" aria-live="polite"><span class="big"></span><p></p></div><div class="ppl">${MAN.repeat(100)}</div><p class="note">${tr('Real counts from the 7,043 customers of the project, not a prediction.','Chiffres réels des 7 043 clients du projet, pas une prédiction.')}</p>`;
+  const draw=()=>{const [y,n]=DATA.churn[S.churn.join('')]||[0,0],few=n<30,r=n?y/n*100:0,avg=26.5;
+   el.querySelector('.big').textContent=few?'–':pct(r);
+   el.querySelector('p').textContent=!n?tr('No customer in the data had this profile.',"Aucun client des données n'avait ce profil."):few?tr(`Only ${n} customers had this profile: too few to conclude.`,`Seulement ${n} clients avaient ce profil : trop peu pour conclure.`):tr(`of the ${num(n)} customers with this profile left. The average is 26.5%.`,`des ${num(n)} clients avec ce profil sont partis. La moyenne est de 26,5 %.`);
+   el.querySelectorAll('.ppl svg').forEach((s,i)=>s.classList.toggle('on',!few&&i<Math.round(r)));
+   el.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',S.churn[b.dataset.i]===+b.dataset.j))};
+  el.onclick=e=>{const b=e.target.closest('.opt');if(b){S.churn[b.dataset.i]=+b.dataset.j;draw()}};draw()},
+
+ segments(el){
+  const g=DATA.seg,N=['Affluent Connoisseurs','Deal-Hunting Families','Established Family Shoppers','Budget-Conscious Households'],C=['#141210','#d9541e','#1c8a4c','#2459c4'],acc=[30.5,19,11,9.3];
+  const F=[[tr('Income per year','Revenu annuel'),5000,120000,1000],[tr('Spent over 2 years','Dépenses sur 2 ans'),0,2500,10],[tr('Children at home','Enfants à la maison'),0,3,1],[tr('Purchases','Achats'),0,30,1],[tr('Web visits per month','Visites web par mois'),0,12,1],[tr('Purchases with a discount','Achats avec réduction'),0,10,1]];
+  const from=k=>g.avg[k].map((v,i)=>Math.round(v/F[i][3])*F[i][3]);S.seg=S.seg||from(0);
+  const uid='s'+Math.random().toString(36).slice(2,6);
+  el.innerHTML=`<h4>${tr('Move the sliders: which segment does this customer belong to?','Bougez les curseurs : à quel segment appartient ce client ?')}</h4><div class="sg"><div>${F.map((f,i)=>`<div class="rng"><label for="${uid+i}">${f[0]}</label><b></b><input id="${uid+i}" type="range" min="${f[1]}" max="${f[2]}" step="${f[3]}" value="${S.seg[i]}" data-i="${i}"></div>`).join('')}</div><div><canvas role="img" aria-label="${tr('2,054 customers coloured by segment, with the described customer marked','2 054 clients colorés par segment, avec le client décrit')}"></canvas><div aria-live="polite"><p class="nm"></p><p class="ac"></p></div></div></div><p class="ad" style="margin:6px 0 0"></p><div class="who4">${N.map((n,k)=>opt(false,`data-k="${k}"`,`<i class="dot" style="background:${C[k]}"></i>${n}`,'w')).join('')}</div>`;
+  const cv=el.querySelector('canvas'),x=cv.getContext('2d');
+  const draw=()=>{const z=S.seg.map((v,i)=>(v-g.mu[i])/g.sd[i]),d=g.cen.map(c=>c.reduce((s,v,i)=>s+(v-z[i])**2,0)),k=d.indexOf(Math.min(...d));
+   const P2=g.pc.map(c=>c.reduce((s,v,i)=>s+v*(z[i]-g.off[i]),0));
+   const w=cv.clientWidth,h=cv.clientHeight,dp=Math.min(devicePixelRatio||1,2);if(!w)return;cv.width=w*dp;cv.height=h*dp;x.scale(dp,dp);
+   const X=v=>Math.min(w-12,Math.max(12,(v+3.6)/8*w)),Y=v=>Math.min(h-12,Math.max(12,h-(pull(v)+4.6)/7.4*h));
+   g.pts.forEach(p=>{x.globalAlpha=p[2]===k?.9:.22;x.fillStyle=C[p[2]];x.beginPath();x.arc(X(p[0]),Y(p[1]),2.3,0,7);x.fill()});
+   x.globalAlpha=1;x.fillStyle=C[k];x.strokeStyle='#fff';x.lineWidth=4;x.beginPath();x.arc(X(P2[0]),Y(P2[1]),11,0,7);x.fill();x.stroke();
+   el.querySelector('.nm').textContent=N[k];el.querySelector('.ac').textContent=tr(`${num(g.n[k]===439?440:g.n[k]===211?210:g.n[k])} customers. ${pct(acc[k],1)} accepted the last campaign.`,`${num(g.n[k]===439?440:g.n[k]===211?210:g.n[k])} clients. ${pct(acc[k],1)} ont accepté la dernière campagne.`);
+   el.querySelector('.ad').innerHTML=`<b>${tr('What I would do','Ce que je ferais')}${tr(':',' :')}</b> ${esc(t(P.find(p=>p.id==='segments').recs)[k].replace(/^[^:]*:\s*/,'').replace(/^./,c=>c.toUpperCase()))}`;
+   el.querySelectorAll('.rng b').forEach((b,i)=>b.textContent=num(S.seg[i]));
+   el.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===k))};
+  el.oninput=e=>{if(e.target.dataset.i){S.seg[e.target.dataset.i]=+e.target.value;draw()}};
+  el.onclick=e=>{const b=e.target.closest('.opt');if(b){S.seg=from(+b.dataset.k);el.querySelectorAll('input').forEach((n,i)=>n.value=S.seg[i]);draw()}};
+  new ResizeObserver(draw).observe(cv);draw()},
+
+ hotels(el){
+  const nm=i=>tr('Hotel ','Hôtel ')+'ABCDE'[i];
+  el.innerHTML=`<h4>${tr("Write reviews and watch how much the author's opinion counts","Écrivez des avis et voyez combien pèse l'avis de l'auteur")}</h4><div class="ans" aria-live="polite" style="margin-top:0"><span class="big"></span><p></p></div><div class="ht">${[0,1,2,3,4].map(i=>`<div class="hrow">${opt(false,`data-h="${i}" aria-label="${tr('Add a review of','Ajouter un avis sur')} ${nm(i)}"`,'+ '+nm(i)).replace('aria-pressed="false"','')}<div class="trk"></div></div>`).join('')}</div><div class="pre">${opt(false,'data-p="1,1,1,1,1"',tr('5 different hotels','5 hôtels différents')).replace('aria-pressed="false"','')}${opt(false,'data-p="5,0,0,0,0"',tr('5 times the same hotel','5 fois le même hôtel')).replace('aria-pressed="false"','')}${opt(false,'data-p="0,0,0,0,0"',tr('Start again','Recommencer')).replace('aria-pressed="false"','')}</div><p class="note">${tr('A second review of the same hotel earns 1/2 point, a third 1/3, and so on. Varied travellers rank first.',"Un deuxième avis sur le même hôtel rapporte 1/2 point, un troisième 1/3, et ainsi de suite. Les voyageurs aux avis variés passent en premier.")}</p>`;
+  let old=[0,0,0,0,0];const H=n=>{let s=0;for(let i=1;i<=n;i++)s+=1/i;return s};
+  const draw=()=>{const n=S.hot.reduce((a,b)=>a+b),l=S.hot.reduce((a,b)=>a+H(b),0);el.querySelector('.big').textContent=num(l,2);
+   el.querySelector('p').textContent=tr(`is this author's level, for ${n} review${n===1?'':'s'}.`,`est le niveau de cet auteur, pour ${n} avis.`);
+   el.querySelectorAll('.trk').forEach((r,i)=>{if(S.hot[i]<old[i]||!S.hot[i])r.innerHTML='';for(let j=r.children.length+1;j<=S.hot[i];j++)r.insertAdjacentHTML('beforeend',`<i style="width:${(34/j).toFixed(1)}%">${j<5?(j===1?'1':'1/'+j):''}</i>`)});old=[...S.hot]};
+  el.onclick=e=>{const b=e.target.closest('.opt');if(!b)return;if(b.dataset.h){if(S.hot[b.dataset.h]<8)S.hot[b.dataset.h]++}else{S.hot=b.dataset.p.split(',').map(Number)}draw()};draw()},
+
+ olist(el){
+  const O=DATA.olist,all=Object.keys(O.st),tot=s=>O.st[s].reduce((a,m)=>a+m[0],0),mx=Math.sqrt(tot('SP'));
+  const names=all.map(s=>[s,DATA.names[s]]).sort((a,b)=>a[1].localeCompare(b[1]));
+  el.innerHTML=`<h4>${tr('Click a state to filter the dashboard','Cliquez sur un État pour filtrer le tableau de bord')}</h4><div class="ol"><svg class="map" viewBox="-6 0 802 812" role="img" aria-label="${tr('Map of Brazil, brighter where there are more orders','Carte du Brésil, plus claire là où il y a plus de commandes')}">${all.sort((a,b)=>(a==='DF')-(b==='DF')).map(s=>`<path d="${DATA.shapes[s]}" data-s="${s}"><title>${DATA.names[s]}</title></path>`).join('')}</svg><div><div class="pickst"><select aria-label="${tr('State','État')}"><option value="">${tr('All of Brazil','Tout le Brésil')}</option>${names.map(n=>`<option value="${n[0]}">${n[1]}</option>`).join('')}</select>${['','2017','2018'].map(y=>opt(false,`data-y="${y}"`,y||tr('All','Tout'))).join('')}</div><div class="kpi" aria-live="polite"></div><div class="tip"></div><svg class="ln" height="170"></svg></div></div><p class="note">${tr('Delivered orders, January 2017 to August 2018. The brighter the state, the more orders.','Commandes livrées, de janvier 2017 à août 2018. Plus un État est clair, plus il a de commandes.')}</p>`;
+  const ln=el.querySelector('.ln'),tip=el.querySelector('.tip'),mon=m=>new Date(+m.slice(0,4),+m.slice(5)-1,1).toLocaleDateString(L==='fr'?'fr-FR':'en-US',{month:'long',year:'numeric'});
+  const money=v=>v>=1e6?'R$'+num(v/1e6,2)+(L==='fr'?' M':'M'):v>=1e4?'R$'+num(v/1e3)+(L==='fr'?' k':'k'):'R$'+num(v);let V=[],M=[],pt=[];
+  const draw=()=>{const ids=S.st?[S.st]:all;M=O.months.filter(m=>m.startsWith(S.yr));const rows=M.map(m=>{const i=O.months.indexOf(m),r=[0,0,0,0,0,0,0];ids.forEach(s=>O.st[s][i].forEach((v,j)=>r[j]+=v));return r});V=rows.map(r=>r[1]);
+   const T=rows.reduce((a,r)=>a.map((v,j)=>v+r[j]),[0,0,0,0,0,0,0]);
+   el.querySelector('.kpi').innerHTML=[[num(T[0]),tr('orders','commandes')],[money(T[1]),tr('revenue',"chiffre d'affaires")],[pct(100-T[2]/T[0]*100,1),tr('delivered on time','livrées à temps')],[num(T[3]/T[4],2)+' ★',tr('average review','note moyenne')]].map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+   el.querySelectorAll('.map path').forEach(p=>{const k=Math.sqrt(tot(p.dataset.s))/mx;p.style.fill=p.dataset.s===S.st?'#ffd91a':`color-mix(in oklab,#8ff0b4 ${Math.round(14+k*86)}%,#0b6b3a)`});
+   el.querySelector('select').value=S.st;el.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.y===S.yr));line();say(-1)};
+  const line=()=>{const w=ln.clientWidth,h=170;if(!w)return;ln.setAttribute('viewBox',`0 0 ${w} ${h}`);const mx=Math.max(...V,1);pt=V.map((v,i)=>[8+i*(w-16)/Math.max(1,V.length-1),h-26-v/mx*(h-44)]);const d='M'+pt.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L');
+   ln.innerHTML=`<path d="${d}L${pt.at(-1)[0]} ${h-26}L8 ${h-26}Z" fill="#ffd91a" opacity=".16"/><path d="${d}" fill="none" stroke="#ffd91a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle r="7" fill="#ffd91a" stroke="#075029" stroke-width="3" cx="-20"/><text x="8" y="${h-6}">${mon(M[0])}</text><text x="${w-8}" y="${h-6}" text-anchor="end">${mon(M.at(-1))}</text>`};
+  const say=i=>{const c=ln.querySelector('circle');if(i<0)i=V.indexOf(Math.max(...V)),tip.textContent=tr('Best month: ','Meilleur mois : ')+mon(M[i])+', '+money(V[i]);else tip.textContent=mon(M[i]).replace(/^./,x=>x.toUpperCase())+tr(': ',' : ')+money(V[i]);if(c&&pt[i]){c.setAttribute('cx',pt[i][0]);c.setAttribute('cy',pt[i][1])}};
+  ln.onpointermove=e=>{const r=ln.getBoundingClientRect();say(Math.max(0,Math.min(V.length-1,Math.round((e.clientX-r.left-8)/(r.width-16)*(V.length-1)))))};ln.onpointerleave=()=>say(-1);
+  el.onclick=e=>{const p=e.target.closest('path[data-s]'),b=e.target.closest('.opt');if(p)S.st=S.st===p.dataset.s?'':p.dataset.s;else if(b)S.yr=b.dataset.y;else return;draw()};
+  el.onchange=e=>{if(e.target.tagName==='SELECT'){S.st=e.target.value;draw()}};
+  new ResizeObserver(()=>{line();say(-1)}).observe(ln);draw()}
+};
+
+/* ---------- page ---------- */
+function cards(){$('cards').innerHTML=P.map(p=>`<article class="proj ${p.id}"><div class="info"><span class="tag">${esc(t(p.tag))}</span><h3>${esc(t(p.title))}</h3><p>${esc(t(p.short))}</p><p class="res">${esc(t(p.res))}</p><div class="chips">${p.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div><a class="btn" href="#${p.id}">${W[L].read} →</a></div><div class="tool" data-t="${p.id}"></div></article>`).join('');mount($('cards'))}
+const mount=r=>r.querySelectorAll('[data-t]').forEach(e=>TOOL[e.dataset.t](e));
 const bars=c=>`<div class="fig"><h3>${esc(t(c.t))}</h3>${c.d.map(r=>`<div class="row${r[2]?' hi':''}"><span>${esc(t(r[0]))}</span><div class="bar"><i style="width:${(r[1]/c.max*100).toFixed(1)}%"></i></div><b>${num(r[1],c.dec??1)}${c.u?(L==='fr'?' ':'')+c.u:''}</b></div>`).join('')}<p class="cap">${esc(t(c.c))}</p></div>`;
+let was='';
 function show(keep){
- const id=location.hash.slice(1),p=P.find(x=>x.id===id),el=$('case'),w=W[L];
- if(!p){document.body.classList.remove('reading');el.classList.remove('on');el.innerHTML='';return}
- document.body.classList.add('reading');el.classList.add('on');
- el.innerHTML=`<div class="wrap"><a class="back" href="#projects">${w.back}</a><p class="tag" style="margin:0 0 8px">${esc(t(p.tag))}</p><h1>${esc(t(p.title))}</h1><div class="chips">${p.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+ const id=location.hash.slice(1),i=P.findIndex(x=>x.id===id),p=P[i],el=$('case'),w=W[L];
+ if(!p){const r=was;was='';document.body.classList.remove('reading');el.classList.remove('on');el.innerHTML='';if(r&&!keep){cards();const h=$(id);if(h)h.scrollIntoView({behavior:'instant'})}return}
+ was=id;document.body.classList.add('reading');el.classList.add('on');const nx=P[(i+1)%P.length];
+ el.innerHTML=`<div class="wrap"><a class="back" href="#projects">${w.back}</a><p class="tag">${esc(t(p.tag))}</p><h1>${esc(t(p.title))}</h1><div class="chips">${p.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
  <div class="exec">${p.exec.map(e=>e.length===3?`<div><h3>${esc(t(e[0]))}</h3><div class="big">${esc(big(e[1]))}</div><p>${esc(t(e[2]))}</p></div>`:`<div><h3>${esc(t(e[0]))}</h3><p>${esc(t(e[1]))}</p></div>`).join('')}</div>
+ <div class="proj ${p.id}"><div class="tool" data-t="${p.id}"></div></div>
  <div class="body"><div><h2>${w.prob}</h2><p>${esc(t(p.problem))}</p><h2>${w.data}</h2><p>${esc(t(p.data))}</p><h2>${w.steps}</h2><ul>${t(p.steps).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${p.insights?`<h2>${w.ins}</h2><ul>${t(p.insights).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}<h2>${w.recs}</h2><ul>${t(p.recs).map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h2>${w.lim}</h2><p>${esc(t(p.limits))}</p>${p.built?`<h2>${w.built}</h2><p>${esc(t(p.built))}</p>`:''}<a class="btn main code" href="${p.repo}">${w.code}</a></div>
- <div>${p.charts.map(bars).join('')}<div class="fig"><h3>${esc(t(p.fig.t))}</h3><img src="${p.fig.src}" alt="${esc(t(p.fig.alt))}"></div></div></div></div>`;
- if(!keep)scrollTo(0,0);
+ <div>${p.charts.map(bars).join('')}${[p.fig,p.img!==p.fig.src&&!p.img.includes('_card')?{src:p.img,alt:p.imgAlt,t:p.imgAlt}:0].filter(Boolean).map(f=>`<div class="fig"><h3>${esc(t(f.t))}</h3><button class="zoom" aria-label="${w.zoom}: ${esc(t(f.t))}"><img src="${f.src}" alt="${esc(t(f.alt))}"></button></div>`).join('')}</div></div>
+ <a class="next" href="#${nx.id}"><div><span>${w.next}</span><b>${esc(t(nx.title))}</b></div><i>→</i></a></div>`;
+ mount(el);if(!keep)scrollTo({top:0,behavior:'instant'});
 }
-function setL(l){L=l;document.documentElement.dataset.l=l;document.documentElement.lang=l;$('b-en').setAttribute('aria-pressed',l==='en');$('b-fr').setAttribute('aria-pressed',l==='fr');try{localStorage.setItem('jj-lang',l)}catch(e){}cards();show(true)}
+$('case').addEventListener('click',e=>{const z=e.target.closest('.zoom');if(z){const m=z.querySelector('img');$('dlgi').src=m.src;$('dlgi').alt=m.alt;$('dlgx').textContent=W[L].close;$('dlg').showModal()}});
+$('dlg').addEventListener('click',e=>{if(e.target.id!=='dlgi')$('dlg').close()});
+
+/* tools list: click one to see where it was used */
+const K=[[{en:'Analysis and BI',fr:'Analyse et BI'},[['SQL (PostgreSQL)','olist'],['Power BI','olist'],['Excel','']]],[{en:'Programming',fr:'Programmation'},[['Python','olist hotels'],['pandas','olist hotels'],['NumPy','hotels'],['scikit-learn',''],['scikit-surprise','hotels']]],['Machine learning',[['Classification','churn'],['Clustering (K-Means)','segments'],[{en:'Recommendation',fr:'Recommandation'},'hotels']]],[{en:'Environment',fr:'Environnement'},[['Altair AI Studio','churn segments'],['Jupyter','olist'],['Google Colab','hotels'],['GitHub','olist churn segments hotels'],[{en:'AI coding assistants',fr:'Assistants de code IA'},'hotels']]]];
+let kt='';
+function tools(){$('tools').innerHTML=`<h2 style="margin:0">${tr('Tools','Outils')}</h2>${K.map((g,a)=>`<div><h3>${esc(t(g[0]))}</h3><div class="chips">${g[1].map((x,b)=>x[1]?`<button class="has" data-k="${a}-${b}" aria-pressed="${kt===a+'-'+b}">${esc(t(x[0]))}</button>`:`<button tabindex="-1">${esc(t(x[0]))}</button>`).join('')}</div></div>`).join('')}<p id="used" aria-live="polite"></p>`;
+ const [a,b]=kt.split('-'),x=kt&&K[a][1][b];$('used').innerHTML=x?tr('Used in: ','Utilisé dans : ')+x[1].split(' ').map(i=>`<a href="#${i}">${esc(t(P.find(p=>p.id===i).title))}</a>`).join(', '):tr('Click a tool to see the projects that use it.',"Cliquez sur un outil pour voir les projets qui l'utilisent.")}
+$('tools').addEventListener('click',e=>{const b=e.target.closest('.has');if(b){kt=kt===b.dataset.k?'':b.dataset.k;tools()}});
+
+/* ---------- opening picture: 2,054 dots that become a chart from each project ---------- */
+const cv=$('dots'),cx=cv.getContext('2d'),ND=DATA.seg.pts.length;let cw=0,chh=0,view=0,auto=!still,raf=0,mouse=null,Q=[],heat=0;
+const SAY=()=>[['96,478','96 478',tr('orders followed in one dashboard','commandes suivies dans un seul tableau de bord'),tr('Orders in Brazil','Commandes au Brésil')],['88%','88 %',tr('of leaving telecom customers flagged before they left','des clients télécom partants repérés avant leur départ'),tr('Churn','Départs clients')],['4','4',tr('retail customer segments, each with its own marketing plan','segments de clients en distribution, chacun avec son plan marketing'),'Segments'],['53%','53 %',tr('of the hotel reviews in the sample gave 5 stars',"des avis d'hôtels de l'échantillon donnaient 5 étoiles"),tr('Hotel reviews',"Avis d'hôtels")]];
+const css=n=>{const s=document.createElement('i');s.style.color=`var(${n})`;document.body.append(s);const c=getComputedStyle(s).color;s.remove();return c};
+let CO=[];const cols=()=>{const d=getComputedStyle(document.body).backgroundColor.match(/\d+/g)[0]<100;CO=[css('--ink'),css('--brick'),d?'#7fa6f0':'#2459c4',d?'#5fcf90':'#12814a',css('--mute'),d?'#f0b429':'#d18e00']};
+const mix=i=>(i*809)%ND;
+function goal(v){const w=cw,h=chh,s=Math.min(w,h);const o=[];for(let i=0;i<ND;i++){let x,y,c;const j=mix(i);
+  if(v===0){const p=DATA.geo[i],k=Math.min(w/41,h/41);x=w/2+(p[0]+54)*k;y=h/2-(p[1]+14.5)*k*1.03;c=3;if(p[0]>-47.4&&p[0]<-45.6&&p[1]>-24.4&&p[1]<-22.6)c=1}
+  else if(v===1){const f=j/ND,ring=i%9,a=-Math.PI/2+f*Math.PI*2,r=s*(.29+ring*.0185);x=w/2+r*Math.cos(a);y=h/2+r*Math.sin(a);c=f<.88?1:4}
+  else if(v===2){const p=DATA.seg.pts[i];x=w/2+(p[0]-.5)*w/9.2;y=h*.4-pull(p[1])*h/8.2;x=Math.min(w-6,Math.max(6,x));y=Math.min(h-6,Math.max(6,y));c=[0,1,3,2][p[2]]}
+  else{const sh=[.042,.046,.111,.267,.534];let b=0,a=0,f=j/ND;while(b<4&&f>=a+sh[b]){a+=sh[b];b++}const n=Math.round(j-a*ND),per=Math.max(8,Math.floor(w*.15/7)),g=w*.15/per;x=w*.1+b*w*.17+(n%per)*g;y=h-14-Math.floor(n/per)*Math.min(g,(h-30)/(ND*.534/per));c=b===4?1:0}
+  o.push([x,y,c])}return o}
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(!r.width)return;cw=r.width;chh=r.height;cv.width=cw*d;cv.height=chh*d;cx.setTransform(d,0,0,d,0,0);cols();const g=goal(view);if(!Q.length)Q=g.map(p=>({x:p[0],y:p[1],vx:0,vy:0,g:p}));else Q.forEach((q,i)=>{q.g=g[i]});kick()}
+function kick(){heat=150;if(!raf)raf=requestAnimationFrame(step)}
+function step(){raf=0;if(document.body.classList.contains('reading'))return;cx.clearRect(0,0,cw,chh);const B=[[],[],[],[],[],[]];
+ for(const q of Q){if(still){q.x=q.g[0];q.y=q.g[1]}else{q.vx+=(q.g[0]-q.x)*.022;q.vy+=(q.g[1]-q.y)*.022;if(mouse){const dx=q.x-mouse[0],dy=q.y-mouse[1],d=dx*dx+dy*dy;if(d<6400){const f=(1-d/6400)*2.6/Math.sqrt(d+1);q.vx+=dx*f;q.vy+=dy*f}}q.vx*=.84;q.vy*=.84;q.x+=q.vx;q.y+=q.vy}B[q.g[2]].push(q)}
+ const r=cw<480?1.7:2.3;B.forEach((b,i)=>{cx.fillStyle=CO[i];cx.globalAlpha=i===4?.45:.9;cx.beginPath();for(const q of b){cx.moveTo(q.x+r,q.y);cx.arc(q.x,q.y,r,0,7)}cx.fill()});
+ if((--heat>0||mouse)&&!still)raf=requestAnimationFrame(step)}
+function pick(v,user){view=v;if(user)auto=false;const s=SAY();$('pick').innerHTML=s.map((x,i)=>`<button data-v="${i}" aria-pressed="${i===v}">${x[3]}</button>`).join('');$('says').innerHTML=`<strong>${s[v][L==='fr'?1:0]}</strong><span>${s[v][2]}</span>`;if(cw){const g=goal(v);Q.forEach((q,i)=>{q.g=g[i];if(!still){q.vx+=(Math.random()-.5)*14;q.vy+=(Math.random()-.5)*14}});kick()}}
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const v=+b.dataset.v;pick(v,1);$('pick').children[v].focus()}});
+$('pick').addEventListener('pointerover',e=>{const b=e.target.closest('button');if(!b||e.pointerType!=='mouse')return;auto=false;if(+b.dataset.v!==view)pick(+b.dataset.v,1)}); // mouse over = click
+const mv=e=>{const r=cv.getBoundingClientRect();mouse=[e.clientX-r.left,e.clientY-r.top];kick()};
+cv.addEventListener('pointermove',mv);cv.addEventListener('pointerdown',mv);for(const n of['pointerleave','pointerup','pointercancel'])cv.addEventListener(n,()=>{mouse=null;kick()});
+setInterval(()=>{if(auto&&!mouse&&!document.hidden&&scrollY<400&&!document.body.classList.contains('reading'))pick((view+1)%4)},5000);
+new ResizeObserver(size).observe(cv);
+const recol=()=>{cols();kick()};matchMedia('(prefers-color-scheme:dark)').addEventListener('change',recol);new MutationObserver(recol).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+function setL(l){L=l;document.documentElement.dataset.l=l;document.documentElement.lang=l;$('b-en').setAttribute('aria-pressed',l==='en');$('b-fr').setAttribute('aria-pressed',l==='fr');try{localStorage.setItem('jj-lang',l)}catch(e){}cards();tools();pick(view);show(true)}
 $('b-en').addEventListener('click',()=>setL('en'));
 $('b-fr').addEventListener('click',()=>setL('fr'));
 addEventListener('hashchange',()=>show());
