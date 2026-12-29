@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
 <title>José Joumas data portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#24201d);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5f5a53,#aaa39a);--rule:light-dark(#cfcac2,#38332e);--brick:light-dark(#c8371e,#f0684e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:only light;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#24201d);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5f5a53,#aaa39a);--rule:light-dark(#cfcac2,#38332e);--brick:light-dark(#c8371e,#f0684e)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
@@ -109,6 +109,15 @@ a{color:inherit}button,select,input{font:inherit;color:inherit}
 .tool .big{font-size:clamp(42px,5.4vw,68px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--ac);font-variant-numeric:tabular-nums}
 .tool :focus-visible,.proj :focus-visible{outline-color:var(--fg)}
 @media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr);border-radius:22px}}
+/* home page: white card outside, project colour kept inside the tool */
+#cards .proj{background:var(--panel);color:var(--ink);box-shadow:none;color-scheme:only light}
+#cards .proj .tag{color:var(--brick);opacity:1}
+#cards .proj .chips span{border-color:var(--rule)}
+#cards .proj .btn{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#cards .info :focus-visible{outline-color:var(--brick)}
+#cards .tool{color:var(--fg)}
+#cards .segments .tool{background:#e7edfa}#cards .hotels .tool{background:#f8dd9e}
+#cards .churn .tool,#cards .olist .tool{color-scheme:dark}
 /* churn */
 .ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:end}
 .ppl{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px 3px;margin-top:8px}
